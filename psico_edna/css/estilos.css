@@ -1,0 +1,220 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #ad7575;
+}
+
+.banner-inicio{
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    width: 1559px;
+    height: 50px;
+    background-image: url("../img/banner_topo.png");
+}
+
+.container-navegacao{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+a {
+    text-decoration: none;
+    padding: 10px 20px;
+    color: #333;
+    transition: 0.3s;
+}
+
+a:hover{
+    border-radius: 20px;
+    background-color:  #ad7575;
+}
+
+/* segunda-parte */
+
+.banner-logotipo {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    margin-top: 130px;
+    width: 1559px;
+    height: 438px;
+    background-image: url("../img/logotipo_ednacordeiro.png");
+    background-repeat: no-repeat;
+}
+
+/* terceira-parte */
+
+.container-fase-tres{
+    display: flex;
+    justify-content: space-around;
+    width: 1559px;
+    height: auto;
+    margin: 250px 0 250px 0;
+}
+
+.foto-edna{
+    width: 600px;
+    height: 900px;
+    border-radius: 20px;
+    box-shadow: 3px 6px 10px 6px #0000005c;
+}
+
+.foto-edna img{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+}
+
+.container-sobre-edna{
+    width: 700px;
+    height: 900px;
+    border-radius: 20px;
+    background-image: url("../img/imagem_lado_foto.png");
+    background-size: cover;
+    box-shadow: 3px 6px 10px 6px #0000005c;
+}
+
+h1, p {
+    text-align: center;
+    padding: 20px;
+    font-size: 27px;
+}
+
+/* quarta-parte */
+
+.atendimento{
+    display: grid;
+    grid-template-rows: auto 1fr;
+    gap: 20px;
+    margin-top: 350px;
+    width: 100%;
+    height: 670px;
+    box-shadow: 3px 6px 10px 6px #0000005c;
+    background-image: url("../img/imagem_terceira_parte.png");
+}
+
+.primeiro{
+    justify-self: center;
+    width: 750px;
+    height: 125px;
+    box-shadow: 3px 6px 10px 6px #0000005c;
+    border-radius: 5px;
+}
+
+.container-subtitulo{
+    text-align: center;
+}
+
+.ansiedade, .depressao, .psicose, .esquizofrenia{
+    text-align: center;
+}
+
+h3{
+    text-align: center;
+}
+
+.container-emocoes{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    justify-self: center;
+}
+
+.container-ansiedade{
+    width: 600px;
+    height: 150px;
+    padding: 20px;
+    box-shadow: 3px 6px 10px 6px #0000005c;
+    border-radius: 5px;
+}
+
+.paragrafo-ansiedade{
+    font-size: 20px;
+    width: 100%;
+    height: 100%;
+}
+
+.container-depressao{
+    width: 600px;
+    height: 150px;
+    padding: 20px;
+    box-shadow: 3px 6px 10px 6px #0000005c;
+    border-radius: 5px;
+}
+
+.paragrafo-depressao{
+    font-size: 20px;
+    width: 100%;
+    height: 100%;
+}
+
+.container-psicose{
+    width: 600px;
+    height: 150px;
+    padding: 20px;
+    box-shadow: 3px 6px 10px 6px #0000005c;
+    border-radius: 5px;
+}
+
+.paragrafo-psicose{
+    font-size: 20px;
+    width: 100%;
+    height: 100%;
+}
+
+.container-esquizofrenia{
+     width: 600px;
+    height: 150px;
+    padding: 20px;
+    box-shadow: 3px 6px 10px 6px #0000005c;
+    border-radius: 5px;
+}
+
+.paragrafo-esquizofrenia{
+    font-size: 20px;
+    width: 100%;
+    height: 100%;
+}
+
+/* Rodapé */
+
+.rodape{
+    position: relative;
+    margin-top: 400px;
+    width: 1559px;
+    height: 300px;
+    box-shadow: 3px 6px 10px 6px #0000005c;
+    border-radius: 5px;
+    background-image: url("../img/imagem_rodape.png");
+}
+
+iframe{
+    position: absolute;
+    width: 500px;
+    height: 200px;
+    top: 60px;
+    left: 200px;
+    border-radius: 25%;
+    box-shadow: 3px 6px 10px 6px #0000005c;
+}
+
+.redes-sociais{
+    position: absolute;
+    top: 150px;
+    right: 500px;
+}
+
+.instagram{
+    width: 50px;
+    height: 50px;
+}
+
+.Whatsapp{
+    width: 50px;
+    height: 50px;
+}
